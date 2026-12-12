@@ -1,39 +1,32 @@
 <!-- NAV_START -->
-> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/downloads) | [📦 Releases & Assets](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1) | [🌐 Live Web / Download Center](https://souvik-dey-28.github.io/tcs-scientific-calculator-web/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
+> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/downloads) | [📦 Release Assets](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/tag/v1.0.1) | [🌐 Live App](https://souvik-dey-28.github.io/tcs-scientific-calculator-web/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
 >
-> **Direct Assets (`v1.0.1`):** [⬇️ Setup (.EXE)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe) · [⬇️ Installer (.MSI)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-1.0.1-win-x64.msi) · [⬇️ Portable (.EXE)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) · [⬇️ Chrome Extension (.ZIP)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/tcs-scientific-calculator-chrome-extension.zip) · [🌐 Open Web Calculator](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html)
+> **Direct Platform Downloads:** [⬇️ Offline Web Bundle (.ZIP, 76 KB)](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/download/v1.0.1/tcs-scientific-calculator-web-1.0.1.zip) · [🌐 Open Live Online](https://souvik-dey-28.github.io/tcs-scientific-calculator-web/)
 <!-- NAV_END -->
 
-# Download & Assets Guide — TCS Scientific Calculator — Live Web Edition (HTML / CSS / jQuery)
+# Download & Install Guide — TCS Scientific Calculator — Live Web Edition (HTML / CSS / jQuery)
 
-**Platform:** Web (Static HTML/CSS/jQuery)
+**Platform:** Web Browser (Static HTML / CSS / jQuery)
 
-## Direct Downloads & Assets (`v1.0.1`)
+## Platform Downloads & Release Assets
 
-- **All-in-One Download Portal**: [https://souvik-dey-28.github.io/TCS-Scientific-Calculator/](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/)
-- **Live TCS Web Calculator**: [https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html)
-- **GitHub Releases (All Installers)**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1)
+- **This Platform's Release Page**: [https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/tag/v1.0.1](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/tag/v1.0.1)
+- **`downloads` Branch**: [https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/downloads](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/downloads)
+- **All-Platforms Hub Releases**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases)
 
-| Download | File Name | Direct Link |
+| Download | File / Hosting | Link |
 | :--- | :--- | :--- |
-| Live Web / Site | Hosted via GitHub Pages | [Open Live App / Page](https://souvik-dey-28.github.io/tcs-scientific-calculator-web/) |
-| Platform Package (`.ZIP`) | `tcs-scientific-calculator-web.zip` | [Download from `downloads` branch](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/raw/downloads/packages/tcs-scientific-calculator-web.zip) |
-| Windows Setup Wizard (`.EXE`) | `TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe` (`49.25 MB`) | [Download Setup .EXE](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe) |
-| Windows Installer (`.MSI`) | `TCS-Scientific-Calculator-1.0.1-win-x64.msi` (`48.46 MB`) | [Download .MSI](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-1.0.1-win-x64.msi) |
-| Windows Portable Always-on-Top (`.EXE`) | `TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe` (`133.29 MB`) | [Download Portable .EXE](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) |
-| Chrome Extension (`.ZIP`) | `tcs-scientific-calculator-chrome-extension.zip` (`30 KB`) | [Download Extension .ZIP](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/tcs-scientific-calculator-chrome-extension.zip) |
-| Local Download Card (`.HTML`) | `download.html` | [Download HTML](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/download.html) |
+| Live Online App | GitHub Pages | [Open Live App](https://souvik-dey-28.github.io/tcs-scientific-calculator-web/) |
+| Offline Web Bundle (.ZIP, 76 KB) | `tcs-scientific-calculator-web-1.0.1.zip` | [Download from Release](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/releases/download/v1.0.1/tcs-scientific-calculator-web-1.0.1.zip) · [From `downloads` branch](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/raw/downloads/packages/tcs-scientific-calculator-web-1.0.1.zip) |
 
-> **Why installers are in Releases & `downloads` branch:** GitHub rejects commits containing files over `100 MB` (Portable `.EXE` is `133.29 MB`), so binaries are served directly through **GitHub Releases** and linked from [`downloads`](https://github.com/souvik-dey-28/tcs-scientific-calculator-web/tree/downloads) & [`DOWNLOAD.md`](./DOWNLOAD.md).
 
-## How to Run or Build This Repository Locally
-Open `Calculator.html` directly in any browser or visit the Live GitHub Pages link above.
+## How to Run / Install
+Open the Live Web App URL or extract `tcs-scientific-calculator-web-1.0.1.zip` and open `Calculator.html`.
 
-## Browse All Platform Branches in Unified Hub
-- [🏠 `main` — TCS Scientific Calculator](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/main)
-- [🪟 `desktop-windows` — All Windows Editions](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/desktop-windows)
-- [🐧 `linux` — Ubuntu & Kali Editions](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/linux)
-- [🌐 `web` — HTML/JS & Angular Editions](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/web)
-- [🧩 `chrome-extension` — Chrome Extension](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/chrome-extension)
-- [🤖 `android` — Android Studio Project](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/android)
-- [📥 `downloads` — GitHub Pages Download Center](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/tree/downloads)
+## Other Platforms (Unified Hub)
+- [🪟 Windows (.EXE / .MSI / Portable)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1)
+- [🐧 Linux (.DEB / .TAR.GZ)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/linux-v1.0.1)
+- [🤖 Android (.APK)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/android-v1.0.1)
+- [🌐 Web App (.ZIP / Live)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/web-v1.0.1)
+- [🧩 Chrome Extension (.ZIP)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/chrome-v1.0.1)
+- [☕ JavaFX (.JAR / .ZIP)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/javafx-v1.0.1)
